@@ -1,5 +1,7 @@
 # Scale Helper
 
+[![Build](https://github.com/swollen-jid/scale-helper/actions/workflows/build.yml/badge.svg)](https://github.com/swollen-jid/scale-helper/actions/workflows/build.yml)
+
 An Android app for learning modal scales on the guitar fretboard. Pick a key and a scale, and the
 neck shows you every place it lives, with the root, third, fifth and seventh in their own colours
 so the chord tones stay visible inside the shape.
@@ -78,3 +80,7 @@ ui/
 The `music` package is pure Kotlin and carries the tests, including a check that every scale on
 every selectable root spells one letter per generic degree and lands on the right pitch, and that
 the modal families really are rotations of one another.
+
+## License
+
+[MIT](LICENSE)
